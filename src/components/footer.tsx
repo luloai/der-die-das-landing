@@ -135,9 +135,24 @@ export function Footer() {
             <h4 className="text-lg mb-4 font-medium">Developer</h4>
             <ul className="space-y-3">
               <li>
-                <span className="text-sm text-gray-400">
-                  Made by Sara Ortiz Drada
-                </span>
+                <a
+                  href="https://www.luloai.com/about-us"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-gray-400 hover:text-white transition-colors"
+                >
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.luloai.com/contact-us"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-gray-400 hover:text-white transition-colors"
+                >
+                  Contact Us
+                </a>
               </li>
               <li>
                 <a
