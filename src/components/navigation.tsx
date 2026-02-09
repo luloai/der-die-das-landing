@@ -7,8 +7,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { href: "#features", label: "Features" },
   { href: "#screenshots", label: "Screenshots" },
+  { href: "#features", label: "Features" },
   { href: "#how-it-works", label: "How It Works" },
 ];
 
