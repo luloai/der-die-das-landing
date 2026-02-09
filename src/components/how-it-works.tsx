@@ -76,21 +76,23 @@ export function HowItWorks() {
                 className="flex flex-col items-center text-center"
               >
                 {/* Icon circle */}
-                <div className="relative mb-6">
-                  <div
-                    className={`w-36 h-36 rounded-full ${step.lightColor} flex items-center justify-center`}
-                  >
-                    <Image
-                      src={step.icon}
-                      alt={step.title}
-                      width={80}
-                      height={80}
-                      className="w-20 h-20"
-                    />
+                <div className="relative mb-6 z-10">
+                  <div className="w-36 h-36 rounded-full bg-white">
+                    <div
+                      className={`w-full h-full rounded-full ${step.lightColor} flex items-center justify-center`}
+                    >
+                      <Image
+                        src={step.icon}
+                        alt={step.title}
+                        width={80}
+                        height={80}
+                        className="w-20 h-20"
+                      />
+                    </div>
                   </div>
                   {/* Step number badge */}
                   <div
-                    className={`absolute -bottom-1 -right-1 w-10 h-10 rounded-full ${step.color} text-white text-sm font-bold flex items-center justify-center shadow-lg ring-4 ring-white`}
+                    className={`absolute -bottom-1 -right-1 w-10 h-10 rounded-full ${step.color} text-white text-sm font-bold flex items-center justify-center shadow-lg`}
                   >
                     {step.number}
                   </div>
