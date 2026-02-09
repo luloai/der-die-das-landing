@@ -40,6 +40,14 @@
   --color-cream: #fafaf5;
   --color-warm-white: #f8f7f2;
 
+  /* Feature card colors */
+  --color-feature-indigo: #6C7EB7;
+  --color-feature-rose: #B4748B;
+  --color-feature-eucalyptus: #5D9E82;
+  --color-feature-honey: #C49A52;
+  --color-feature-terra: #B87B65;
+  --color-feature-graphite: #4B5563;
+
   /* shadcn required tokens */
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);

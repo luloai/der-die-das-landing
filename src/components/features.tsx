@@ -63,7 +63,7 @@ export function Features() {
           <span className="text-sm font-semibold text-sage-600 uppercase tracking-wider">
             Features
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-navy-900 tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 tracking-tight">
             Everything you need{" "}
             <span className="text-gradient">in one place</span>
           </h2>
@@ -78,7 +78,7 @@ export function Features() {
           <BentoCard
             feature={features[0]}
             index={0}
-            className="sm:col-span-2 bg-[#6C7EB7]"
+            className="sm:col-span-2 bg-feature-indigo"
             layout="horizontal"
           />
 
@@ -86,7 +86,7 @@ export function Features() {
           <BentoCard
             feature={features[1]}
             index={1}
-            className="sm:row-span-2 bg-[#B4748B]"
+            className="sm:row-span-2 bg-feature-rose"
             layout="tall"
           />
 
@@ -94,7 +94,7 @@ export function Features() {
           <BentoCard
             feature={features[2]}
             index={2}
-            className="bg-[#5D9E82]"
+            className="bg-feature-eucalyptus"
             layout="compact"
           />
 
@@ -102,7 +102,7 @@ export function Features() {
           <BentoCard
             feature={features[3]}
             index={3}
-            className="bg-[#C49A52]"
+            className="bg-feature-honey"
             layout="compact"
           />
 
@@ -110,7 +110,7 @@ export function Features() {
           <BentoCard
             feature={features[4]}
             index={4}
-            className="bg-[#B87B65]"
+            className="bg-feature-terra"
             layout="compact"
           />
 
@@ -118,7 +118,7 @@ export function Features() {
           <BentoCard
             feature={features[5]}
             index={5}
-            className="sm:col-span-2 bg-[#4B5563]"
+            className="sm:col-span-2 bg-feature-graphite"
             layout="horizontal"
           />
         </div>
@@ -141,7 +141,7 @@ function BentoCard({ feature, index, className, layout }: BentoCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.5, delay: index * 0.08 }}
-      className={`${className} rounded-3xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl`}
+      className={`${className} rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl`}
     >
       {/* Decorative background shapes */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -182,7 +182,7 @@ function HorizontalLayout({
           src={feature.iconPath}
           alt={feature.title}
           fill
-          className="object-contain drop-shadow-2xl"
+          className="object-contain drop-shadow-lg"
           unoptimized
           loading="lazy"
         />
@@ -203,7 +203,7 @@ function TallLayout({ feature }: { feature: (typeof features)[number] }) {
             src={feature.iconPath}
             alt={feature.title}
             fill
-            className="object-contain drop-shadow-2xl"
+            className="object-contain drop-shadow-lg"
             unoptimized
             loading="lazy"
           />
@@ -233,7 +233,7 @@ function CompactLayout({ feature }: { feature: (typeof features)[number] }) {
             src={feature.iconPath}
             alt={feature.title}
             fill
-            className="object-contain drop-shadow-xl"
+            className="object-contain drop-shadow-lg"
             unoptimized
             loading="lazy"
           />

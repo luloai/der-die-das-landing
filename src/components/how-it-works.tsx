@@ -51,7 +51,7 @@ export function HowItWorks() {
           <span className="text-sm font-semibold text-sage-600 uppercase tracking-wider">
             How it works
           </span>
-          <h2 className="mt-3 text-4xl sm:text-5xl font-bold text-navy-900 tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 tracking-tight">
             Three simple steps
           </h2>
           <p className="mt-4 text-lg text-navy-400">

@@ -118,7 +118,7 @@ export function AppShowcase() {
           <span className="text-sm font-semibold text-sage-600 uppercase tracking-wider">
             App Preview
           </span>
-          <h2 className="mt-3 text-4xl sm:text-5xl font-bold text-navy-900 tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 tracking-tight">
             Designed to make
             <br />
             learning{" "}

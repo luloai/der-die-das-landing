@@ -138,7 +138,7 @@ export function Hero() {
                   alt="Browse vocabulary categories"
                   width={931}
                   height={2016}
-                  className="w-full h-auto drop-shadow-xl rounded-[1.5rem]"
+                  className="w-full h-auto drop-shadow-lg rounded-2xl"
                 />
               </div>
               <div className="w-[210px] sm:w-[230px] lg:w-[250px] shrink-0">
@@ -147,7 +147,7 @@ export function Hero() {
                   alt="Learn articles with pronunciation"
                   width={931}
                   height={2016}
-                  className="w-full h-auto drop-shadow-2xl rounded-[1.5rem]"
+                  className="w-full h-auto drop-shadow-lg rounded-2xl"
                 />
               </div>
             </div>
