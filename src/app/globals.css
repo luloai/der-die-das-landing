@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Brand colors */
+  --color-sage-50: #f4f6ef;
+  --color-sage-100: #e8edde;
+  --color-sage-200: #d3ddc0;
+  --color-sage-300: #b5c697;
+  --color-sage-400: #9ab274;
+  --color-sage-500: #7d9956;
+  --color-sage-600: #627a42;
+  --color-sage-700: #4c5e35;
+  --color-sage-800: #3f4d2e;
+  --color-sage-900: #364229;
+
+  --color-navy-50: #f0f2f7;
+  --color-navy-100: #dde2ee;
+  --color-navy-200: #c1c9de;
+  --color-navy-300: #97a4c6;
+  --color-navy-400: #7080ab;
+  --color-navy-500: #516493;
+  --color-navy-600: #414f7a;
+  --color-navy-700: #384264;
+  --color-navy-800: #323a54;
+  --color-navy-900: #1b2332;
+
+  --color-article-der: #3b82f6;
+  --color-article-die: #e84393;
+  --color-article-das: #10b981;
+
+  --color-cream: #fafaf5;
+  --color-warm-white: #f8f7f2;
+
+  /* shadcn required tokens */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(0.985 0.002 100);
+  --foreground: oklch(0.22 0.03 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.03 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.03 260);
+  --primary: oklch(0.55 0.12 140);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.95 0.015 140);
+  --secondary-foreground: oklch(0.22 0.03 260);
+  --muted: oklch(0.95 0.01 100);
+  --muted-foreground: oklch(0.5 0.02 260);
+  --accent: oklch(0.93 0.025 140);
+  --accent-foreground: oklch(0.22 0.03 260);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.9 0.01 100);
+  --input: oklch(0.9 0.01 100);
+  --ring: oklch(0.55 0.12 140);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out 2s infinite;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #3b82f6, #e84393, #10b981);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hide scrollbar but keep scrolling */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
