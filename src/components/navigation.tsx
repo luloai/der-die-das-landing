@@ -52,7 +52,7 @@ export function Navigation() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+        scrolled || mobileMenuOpen
           ? "bg-cream/90 backdrop-blur-xl shadow-sm shadow-navy-900/[0.04] border-b border-sage-100/80"
           : "bg-transparent border-b border-transparent"
       }`}

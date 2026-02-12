@@ -131,8 +131,8 @@ export function Hero() {
             </div>
 
             {/* Phone screenshots */}
-            <div className="relative z-10 flex items-start gap-4 sm:gap-5">
-              <div className="w-[210px] sm:w-[230px] lg:w-[250px] mt-10 shrink-0">
+            <div className="relative z-10 flex items-start gap-3 sm:gap-5">
+              <div className="w-[42%] sm:w-[230px] lg:w-[250px] mt-10 shrink-0">
                 <Image
                   src="/images/1.svg"
                   alt="Browse vocabulary categories"
@@ -141,7 +141,7 @@ export function Hero() {
                   className="w-full h-auto drop-shadow-lg rounded-2xl"
                 />
               </div>
-              <div className="w-[210px] sm:w-[230px] lg:w-[250px] shrink-0">
+              <div className="w-[42%] sm:w-[230px] lg:w-[250px] shrink-0">
                 <Image
                   src="/images/3.svg"
                   alt="Learn articles with pronunciation"
