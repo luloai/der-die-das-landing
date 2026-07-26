@@ -8,7 +8,7 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const UMAMI_WEBSITE_ID = "c25ec96d-6cba-44e6-87f8-eb9654655c54";
+const UMAMI_WEBSITE_ID = "9966596e-1786-411e-b168-a345398264ae";
 const UMAMI_SCRIPT_URL =
   process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ?? "https://cloud.umami.is/script.js";
 
