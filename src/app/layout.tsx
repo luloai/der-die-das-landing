@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const inter = Inter({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
+
+const UMAMI_WEBSITE_ID = "c25ec96d-6cba-44e6-87f8-eb9654655c54";
+const UMAMI_SCRIPT_URL =
+  process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ?? "https://cloud.umami.is/script.js";
 
 export const metadata: Metadata = {
   title: "Artikel: Der, Die, Das - Master German Articles",
@@ -35,6 +40,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      {process.env.NODE_ENV === "production" ? (
+        <Script
+          id="umami-analytics"
+          src={UMAMI_SCRIPT_URL}
+          data-website-id={UMAMI_WEBSITE_ID}
+          strategy="afterInteractive"
+        />
+      ) : null}
       <body className={`${inter.variable} antialiased font-sans`}>
         {children}
       </body>
