@@ -10,7 +10,7 @@ const inter = Inter({
 
 const UMAMI_WEBSITE_ID = "9966596e-1786-411e-b168-a345398264ae";
 const UMAMI_SCRIPT_URL =
-  process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ?? "https://cloud.umami.is/script.js";
+  process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ?? "https://umami.yesidlopez.de/umami";
 
 export const metadata: Metadata = {
   title: "Artikel: Der, Die, Das - Master German Articles",
