@@ -35,174 +35,110 @@ export default function PrivacyPolicy() {
           Privacy Policy for Artikel: Der, Die, Das
         </h1>
         <p className="text-navy-900/50 text-sm mb-12">
-          Last updated: 26.09.2025
+          Last updated: 30.12.2026
         </p>
 
-        <p className="text-navy-900/80 leading-relaxed mb-10">
-          Thank you for using <strong>Artikel: Der, Die, Das</strong>. Your
-          privacy is very important to us. This policy explains what information
-          we collect, how we use it, and your rights regarding your data.
-        </p>
-
-        {/* Section 1 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            1. Information We Collect
-          </h2>
           <p className="text-navy-900/80 leading-relaxed mb-4">
-            The app is designed to help you learn German articles in a simple and
-            structured way. To provide this experience,{" "}
-            <strong>we do not require you to create an account</strong> and we do
-            not collect personal information such as your name, email address, or
-            phone number.
+            Thank you for using <strong>Artikel: Der, Die, Das</strong>. This policy covers the iOS and Android versions of the app. This policy explains what information we collect, how we use it, and your rights regarding your data.
           </p>
-          <p className="text-navy-900/80 leading-relaxed mb-3">
-            However, we may collect the following non-personal information:
+        </section>
+
+        <section className="mb-10">
+          <h2 className="text-xl font-bold text-navy-900 mb-4">1. Information We Collect</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            The app is designed to help you learn German articles in a simple and structured way. To provide this experience, <strong>we do not require you to create an account</strong> and we do not collect personal information such as your name, email address, or phone number.
           </p>
-          <ul className="list-disc list-inside text-navy-900/80 leading-relaxed space-y-2 ml-2">
-            <li>
-              <strong>App usage data</strong>: such as number of sessions, time
-              spent in the app, or features used (e.g. categories, favorites,
-              search).
-            </li>
-            <li>
-              <strong>Device information</strong>: such as device type, operating
-              system version, and language settings.
-            </li>
-            <li>
-              <strong>Crash and performance data</strong>: to help us improve
-              stability and performance.
-            </li>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            However, the services we use for ads, purchases and text recognition may collect the following information:
+          </p>
+          <ul className="list-disc list-inside mb-4 text-navy-900/80 leading-relaxed space-y-1 ml-4">
+            <li><strong>Device identifiers</strong>: such as an app installation ID or, where available, an advertising ID.</li>
+            <li><strong>Approximate location</strong>: estimated from your IP address.</li>
+            <li><strong>Usage and advertising data</strong>: such as app launches, and the ads you see or tap.</li>
+            <li><strong>Crash, performance and diagnostic data</strong></li>
+            <li><strong>Purchase history</strong>: whether you have a Pro subscription.</li>
           </ul>
         </section>
 
-        {/* Section 2 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            2. How We Use Information
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed mb-3">
-            We use the collected information to:
+          <h2 className="text-xl font-bold text-navy-900 mb-4">2. How We Use Information</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            This information is used to:
           </p>
-          <ul className="list-disc list-inside text-navy-900/80 leading-relaxed space-y-2 ml-2">
-            <li>Improve the learning experience and app performance</li>
-            <li>Identify and fix technical issues</li>
-            <li>
-              Understand how the app is used so we can make it better
-            </li>
+          <ul className="list-disc list-inside mb-4 text-navy-900/80 leading-relaxed space-y-1 ml-4">
+            <li>Show ads in the free version, and measure how they perform</li>
+            <li>Prevent fraud, and find and fix technical issues</li>
+            <li>Unlock Pro and restore your purchases</li>
           </ul>
-          <p className="text-navy-900/80 leading-relaxed mt-4">
-            We do not sell or share your data with third parties for advertising
-            purposes.
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            The free version shows ads from Google AdMob. To do this, Google and its advertising partners receive the device, location, usage and diagnostic data listed above, and may use it to personalize ads where you allow it. Pro has no ads.
           </p>
         </section>
 
-        {/* Section 3 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            3. Third-Party Services
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed mb-3">
-            To support the app, we may use trusted third-party services such as:
+          <h2 className="text-xl font-bold text-navy-900 mb-4">3. Third-Party Services</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            The app uses these services:
           </p>
-          <ul className="list-disc list-inside text-navy-900/80 leading-relaxed space-y-2 ml-2">
-            <li>
-              <strong>Analytics providers</strong> (e.g. Apple App Store
-              analytics)
-            </li>
-            <li>
-              <strong>Crash reporting tools</strong> (to help fix bugs and
-              improve stability)
-            </li>
+          <ul className="list-disc list-inside mb-4 text-navy-900/80 leading-relaxed space-y-1 ml-4">
+            <li><strong>Google AdMob</strong>: ads, measurement and fraud prevention. On Android, Google’s User Messaging Platform manages ad consent where required. See <a href="https://policies.google.com/technologies/partner-sites" className="underline" target="_blank" rel="noopener noreferrer">how Google uses data from apps</a> and the <a href="https://policies.google.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+            <li><strong>Google Play</strong> (Android): processes payments and manages subscriptions under the Google Privacy Policy linked above.</li>
+            <li><strong>Google ML Kit</strong> (Android): scans documents and recognizes text on your device. Google receives installation identifiers and usage and performance metrics, not the images or recognized text, through these APIs. See the <a href="https://developers.google.com/ml-kit/terms" className="underline" target="_blank" rel="noopener noreferrer">ML Kit Terms</a>.</li>
+            <li><strong>RevenueCat</strong>: uses an app user ID and purchase records to verify subscriptions and restore Pro access. See the <a href="https://www.revenuecat.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
+            <li><strong>Apple</strong> (iOS): payments, and app statistics if you share them with developers in your device settings. See the <a href="https://www.apple.com/legal/privacy/" className="underline" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.</li>
           </ul>
-          <p className="text-navy-900/80 leading-relaxed mt-4">
-            These providers may collect anonymized, non-personal data as
-            described in their own privacy policies.
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            These services handle data as described in their own privacy policies.
           </p>
         </section>
 
-        {/* Section 4 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            4. Data Storage &amp; Security
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed">
-            All collected data is either stored locally on your device.
+          <h2 className="text-xl font-bold text-navy-900 mb-4">4. Data Storage &amp; Security</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            Your favorites, lists, added words and learning progress are stored on your device. Text and photos you import are read on your device and are not sent to us. The data used for ads and purchases is handled by the services in section 3.
           </p>
         </section>
 
-        {/* Section 5 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            5. Data Retention
-          </h2>
-          <ul className="list-disc list-inside text-navy-900/80 leading-relaxed space-y-2 ml-2">
-            <li>
-              All app-related data (such as favorites or learning progress) is
-              stored <strong>only on your device</strong>.
-            </li>
-            <li>
-              You can delete this data anytime directly via your device.
-            </li>
-            <li>Nothing is stored or backed up online.</li>
+          <h2 className="text-xl font-bold text-navy-900 mb-4">5. Data Retention</h2>
+          <ul className="list-disc list-inside mb-4 text-navy-900/80 leading-relaxed space-y-1 ml-4">
+            <li>We do not keep your favorites, lists or learning progress on our servers.</li>
+            <li>Uninstalling the app removes its local data. Depending on your Android settings, device backups may retain and restore app data. You can manage backups in your device settings.</li>
+            <li>Google, RevenueCat and Apple keep the data they receive for as long as their own policies say.</li>
           </ul>
         </section>
 
-        {/* Section 6 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            6. International Users
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed">
-            Because no personal data leaves your device,{" "}
-            <strong>
-              international data transfer laws (such as GDPR or CCPA) do not
-              apply
-            </strong>
-            . Your data remains solely within your local jurisdiction.
+          <h2 className="text-xl font-bold text-navy-900 mb-4">6. International Users</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            Google, RevenueCat and Apple may process data outside your country, including in the United States. Where the law requires it, such as in the European Economic Area, the UK and Switzerland, the app asks for your consent before showing ads.
           </p>
         </section>
 
-        {/* Section 7 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            7. Children&apos;s Privacy
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed">
-            This app is suitable for learners of all ages. We do not knowingly
-            collect personal information from children under the age of 13. If
-            you believe your child has provided personal information, please
-            contact us and we will delete it.
+          <h2 className="text-xl font-bold text-navy-900 mb-4">7. Children&apos;s Privacy</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            This app is suitable for learners of all ages. We do not knowingly collect personal information from children under the age of 13. If you believe your child has provided personal information, please contact us and we will delete it.
           </p>
         </section>
 
-        {/* Section 8 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            8. Your Rights
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed mb-3">
+          <h2 className="text-xl font-bold text-navy-900 mb-4">8. Your Rights</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
             Depending on your location, you may have the right to:
           </p>
-          <ul className="list-disc list-inside text-navy-900/80 leading-relaxed space-y-2 ml-2">
+          <ul className="list-disc list-inside mb-4 text-navy-900/80 leading-relaxed space-y-1 ml-4">
             <li>Access the data collected about you</li>
             <li>Request correction or deletion of your data</li>
-            <li>
-              Opt out of analytics collection (you can do this by adjusting your
-              device settings)
-            </li>
+            <li>Change your ad consent in the app, in Settings where this option is available</li>
           </ul>
         </section>
 
-        {/* Section 9 */}
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-navy-900 mb-4">
-            9. Changes to This Policy
-          </h2>
-          <p className="text-navy-900/80 leading-relaxed">
-            We may update this Privacy Policy from time to time. Any changes will
-            be posted within the app or on our official website. Please review
-            this policy periodically for updates.
+          <h2 className="text-xl font-bold text-navy-900 mb-4">9. Changes to This Policy</h2>
+          <p className="text-navy-900/80 leading-relaxed mb-4">
+            We may update this Privacy Policy from time to time. Any changes will be posted within the app or on our official website. Please review this policy periodically for updates.
           </p>
         </section>
 
